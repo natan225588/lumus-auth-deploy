@@ -1,0 +1,46 @@
+{
+  "name": "לומוס",
+  "short_name": "לומוס",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f1fb",
+  "theme_color": "#6d28d9",
+  "description": "מעקב מהיר אחרי תיעודי פיפי וקקי של לומי, עם היסטוריה, סטטיסטיקה וחלון יציאה משוער.",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "פיפי בחוץ",
+      "short_name": "פיפי בחוץ",
+      "url": "/?quick=pee-outside",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "קקי בחוץ",
+      "short_name": "קקי בחוץ",
+      "url": "/?quick=poop-outside",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "פספוס בבית",
+      "short_name": "בבית",
+      "url": "/?quick=pee-home",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
